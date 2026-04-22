@@ -1,0 +1,44 @@
+-- -- 1. Create the table structure
+-- CREATE TABLE IF NOT EXISTS PRODUCTS (
+--     PRODUCT_ID TEXT,
+--     PRODUCT_NAME TEXT,
+--     SUPPLIER_ID TEXT,
+--     CATEGORY_ID TEXT,
+--     UNIT_TEXT TEXT,
+--     PRICE_REAL REAL
+-- );
+
+
+-- 2. Insert the product data
+-- INSERT INTO PRODUCTS (PRODUCT_ID, PRODUCT_NAME, SUPPLIER_ID, CATEGORY_ID, UNIT_TEXT, PRICE_REAL) 
+-- VALUES 
+--     ('1', 'CHips', '1', '1', '10 BOXES', 18),
+--     ('2', 'Coke', '1', '1', '24 BOTTLES', 19),
+--     ('3', 'Biscuit', '1', '2', '12 packets', 10),
+--     ('4', 'Cake', '2', '2', '10 BOXES', 22),
+--     ('5', 'pizza', '2', '2', '36 BOXES', 21.35);
+
+-- -- 3. View the resuLT
+
+SELECT * FROM PRODUCTS;
+
+SELECT COUNT(PRODUCT_ID) AS Product_Count
+FROM PRODUCTS;
+
+SELECT SUM(PRICE_REAL) AS Total_Price
+FROM PRODUCTS;
+
+SELECT AVG(PRICE_REAL) AS Avarge_Price
+FROM PRODUCTS;
+
+SELECT MIN(PRICE_REAL) AS Minimum_Price
+FROM PRODUCTS;
+
+SELECT MAX(PRICE_REAL) AS Maximum_Price
+FROM PRODUCTS;
+
+SELECT PRODUCT_NAME
+FROM PRODUCTS
+WHERE PRODUCT_NAME LIKE 'C%';
+
+SELECT * FROM PRODUCTS WHERE PRICE_REAL > 18;
